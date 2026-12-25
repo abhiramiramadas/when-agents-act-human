@@ -1,0 +1,75 @@
+# Codebook
+
+How every incident in `data/incidents.csv` is coded. To add or correct an incident, edit `data/build_incidents.py` and run it.
+
+## Inclusion
+
+An incident is included only if all four hold:
+
+1. Artificial agents, not people, produced the behaviour (people may have shaped it).
+2. The behaviour fits at least one of the 12 categories below.
+3. A primary source describes it: a paper, technical report, system card or the operator's own account.
+4. Its date, environment and number of agents can be stated, or their absence recorded.
+
+Viral posts and press stories without a primary source are excluded. Press is used only for dates and headlines.
+
+## Fields
+
+| Field | Meaning |
+| --- | --- |
+| `id` | I01, I02, ... in order of entry |
+| `date` | YYYY-MM when known, otherwise YYYY |
+| `title` | Short name |
+| `environment` | Where it happened |
+| `n_agents` | Number of agents, as reported |
+| `model` | Model or architecture, if disclosed |
+| `what_happened` | One or two sentences, from the primary source |
+| `categories` | One or more of the 12 categories, separated by `;` |
+| `autonomy` | A0 to A5 (below) |
+| `human_influence` | `none`, `setup`, `during` or `directed` (below) |
+| `rate_reported` | `yes` if the source gives a rate or count of the human-like behaviour itself |
+| `rate` | The rate, in words |
+| `replicated` | `yes`, `partial` or `no`: did anyone else reproduce or independently verify it? |
+| `confidence` | `high`, `medium` or `low` (below) |
+| `primary_source` | Link or citation |
+| `headline` | A prominent headline about the incident, if any |
+| `headline_source` | Where the headline appeared |
+| `headline_level` | The autonomy level the headline implies (A0 to A5) |
+| `headline_error` | `yes` if the headline states something the primary source contradicts |
+| `notes` | Anything a reader needs to judge the coding |
+
+## Autonomy scale
+
+Where did the human-like behaviour come from? When evidence fits two levels, code the lower.
+
+| Level | Name | Rule |
+| --- | --- | --- |
+| A0 | Scripted | A human wrote the rule that produces it |
+| A1 | Human-written | A human wrote or directed the specific content; an agent posted it |
+| A2 | Prompted | A human instructed the behaviour or gave a persona or goal aimed at it |
+| A3 | Designed setting | The system was built to simulate social life; the specific act was not scripted |
+| A4 | Open emergence | Open environment, no social goal; agents chose the behaviour |
+| A5 | Off-task emergence | The behaviour arose during an unrelated technical task |
+
+Incidents mixing origins are split (for example Project Sid's roles, A3, and its seeded religion, A2).
+
+## Human influence during the run
+
+- `none`: no human input after starting the system
+- `setup`: humans designed the environment or goal, then stayed out
+- `during`: humans praised, nudged or steered the agents while they ran
+- `directed`: humans wrote, approved or fed the content
+
+## Confidence
+
+- `high`: peer-reviewed paper, or an operator's detailed report with data
+- `medium`: preprint or report with a method but no independent check
+- `low`: primary account with little method, disputed attribution, or press-only pending the primary report
+
+## Hype gap
+
+`hype_gap = headline_level - autonomy`. Positive means the headline implied more autonomy than the source supports. Coded only for incidents with a prominent headline.
+
+## Reliability
+
+All incidents are currently coded by one person. Before submission, a second coder should independently code a random 30% sample; report Cohen's kappa for `autonomy` and `headline_level`.

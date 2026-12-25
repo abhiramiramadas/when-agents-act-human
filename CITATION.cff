@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this database, please cite it as below."
+title: "When AI Agents Act Human: an incident database of human-like behaviour in artificial agents, 1966-2026"
+authors:
+  - family-names: Ramadas
+    given-names: Abhirami
+version: 0.1.0
+date-released: 2026-12-25
+license: CC-BY-4.0
+repository-code: "https://github.com/abhiramiramadas/when-agents-act-human"
+keywords: [AI agents, multi-agent systems, emergence, AI safety, autonomy, media]

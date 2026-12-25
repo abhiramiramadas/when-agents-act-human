@@ -1,0 +1,54 @@
+# When AI Agents Act Human
+
+An open database and paper on human-like social behaviour in artificial agents, from ELIZA (1966) to OpenAI's EIM-1 (2026), coded for **how much of each behaviour the agents actually did themselves**.
+
+![34 incidents by date and autonomy level](figures/timeline.png)
+
+## What's new here
+
+Most papers study one case: Smallville, Moltbook or EIM-1. This project puts every documented case in one history and codes each one the same way:
+
+- **A six-level autonomy scale**, from A0 (a human wrote the rule) to A5 (the behaviour arose during an unrelated task).
+- **Human influence**: did people set up, steer or write the behaviour?
+- **Denominators**: did the source say how often it happened?
+- **The hype gap**: the autonomy a headline implies, minus the autonomy its primary source supports.
+
+## First results (34 incidents)
+
+- 24 of 34 incidents sit at A0–A3 (scripted, human-written, prompted or designed). Only 2 reach A5, both since 2025.
+- Humans shaped 31 of 34 incidents beyond starting the system.
+- 20 of 34 report a rate for the behaviour itself.
+- Of 9 prominent headlines, 6 implied more autonomy than the source supports (mean gap 1.2 levels), and 5 contained a factual error.
+
+These are first measurements from one coder. See the limitations in the paper.
+
+## Files
+
+| Path | What it is |
+| --- | --- |
+| `data/incidents.csv` | The database, one row per incident |
+| `data/incidents.json` | The same, as JSON |
+| `data/build_incidents.py` | Where incidents are written and edited; run it to rebuild the CSV and JSON |
+| `CODEBOOK.md` | Inclusion rules and how every field is coded |
+| `analysis/summarise.py` | Computes every number in the paper into `analysis/summary.json` |
+| `analysis/figure.py` | Draws `figures/timeline.svg` |
+
+```
+python3 data/build_incidents.py
+python3 analysis/summarise.py
+python3 analysis/figure.py
+```
+
+## The paper
+
+The draft paper is written as a Claude Doc. A PDF version will be added to `paper/` before submission.
+
+## Contribute or challenge a coding
+
+Open an issue with the incident, the field you disagree with, and a link to the primary source. New incidents must meet the inclusion rules in `CODEBOOK.md`.
+
+## Cite
+
+See `CITATION.cff`. Data is licensed CC BY 4.0; code is MIT.
+
+Abhirami Ramadas, 2026.
