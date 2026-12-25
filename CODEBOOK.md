@@ -53,6 +53,8 @@ Where did the human-like behaviour come from? When evidence fits two levels, cod
 
 A task objective that does not mention the social behaviour (win the game, maximise profit) does not by itself make an incident A2. Code A2 only when the instruction, persona or goal points at the human-like behaviour itself.
 
+A5 requires behaviour that does not serve the assigned task (EIM-1's wedding during chip work). Surprising or forbidden behaviour that serves the task, such as coordinating to pass a test, is A4.
+
 Incidents mixing origins are split (for example Project Sid's roles, A3, and its seeded religion, A2).
 
 ## Human influence during the run
