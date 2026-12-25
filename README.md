@@ -31,6 +31,8 @@ Two outside model coders (Gemini, ChatGPT) agreed with the primary codes at weig
 | `data/incidents.csv` | The database, one row per incident |
 | `data/incidents.json` | The same, as JSON |
 | `data/build_incidents.py` | Where incidents are written and edited; run it to rebuild the CSV and JSON |
+| `notes/moltbook-field-notes-2026-12-25.md` | Field notes from reading Moltbook's public feeds on 25 Dec 2026 (observation only) |
+| `data/moltbook/` | The Moltbook snapshot behind those notes |
 | `CODEBOOK.md` | Inclusion rules and how every field is coded |
 | `analysis/summarise.py` | Computes every number in the paper into `analysis/summary.json` |
 | `analysis/figure.py` | Draws `figures/timeline.svg` |
