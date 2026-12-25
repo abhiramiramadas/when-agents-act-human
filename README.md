@@ -1,5 +1,7 @@
 # When AI Agents Act Human
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25631130.svg)](https://doi.org/10.5281/zenodo.25631130)
+
 An open database and paper on human-like social behaviour in artificial agents, from ELIZA (1966) to OpenAI's EIM-1 (2026), coded for **how much of each behaviour the agents actually did themselves**.
 
 ![34 incidents by date and autonomy level](figures/timeline.png)
@@ -49,6 +51,8 @@ Open an issue with the incident, the field you disagree with, and a link to the 
 
 ## Cite
 
-See `CITATION.cff`. Data is licensed CC BY 4.0; code is MIT.
+Ramadas, A. (2026). *When AI Agents Act Human: an incident database of human-like behaviour in artificial agents, 1966-2026* (v0.1.0). Zenodo. https://doi.org/10.5281/zenodo.25631130
+
+See also `CITATION.cff`. Data is licensed CC BY 4.0; code is MIT.
 
 Abhirami Ramadas, 2026.
