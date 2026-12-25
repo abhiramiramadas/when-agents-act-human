@@ -6,7 +6,7 @@ date: "December 2026"
 abstract: |
   Reports of AI agents that marry, pray, vote or ask to keep existing are increasingly common, but they are rarely compared, counted or checked for human involvement. This paper builds an open database of 34 documented incidents of human-like social behaviour in artificial agents, from ELIZA in 1966 to OpenAI’s EIM-1 in December 2026, and codes each for behaviour category, a six-level autonomy scale (A0 scripted to A5 off-task emergence), human influence, whether a rate was reported, and source confidence. It also introduces a hype gap measure: the difference between the autonomy a headline implies and the autonomy its primary source supports.
   
-  Most incidents were designed, prompted or directed: 24 of 34 sit at A0 to A3, and only 2 reach A5, both since 2025 and both influenced by people during the run. Humans shaped 31 of 34 incidents beyond starting the system. Only 20 of 34 report any rate for the behaviour. Of 9 prominent headlines, 6 implied more autonomy than the source supports (mean gap 1.2 levels) and 5 contained a factual error. The strongest cases of unprompted behaviour arose in long runs, most of them multi-agent runs with a shared channel, persistence instructions and coordination training. Two model coders from other developers reproduced the main findings (weighted kappa 0.83 and 0.65). The paper argues that incident reports should state denominators and human influence, and that safety testing should study groups of agents, not only individuals.
+  Most incidents were designed, prompted or directed: 24 of 34 sit at A0 to A3, and only 2 reach A5, both since 2025 and both influenced by people during the run. Humans shaped 31 of 34 incidents beyond starting the system. Only 20 of 34 report any rate for the behaviour. Of 9 prominent headlines, 6 implied more autonomy than the source supports (median gap 1 level) and 5 contained a factual error. The strongest cases of unprompted behaviour arose in long runs, most of them multi-agent runs with a shared channel, persistence instructions and coordination training. Two model coders from other developers reproduced the main findings (weighted kappa 0.83 and 0.65). The paper argues that incident reports should state denominators and human influence, and that safety testing should study groups of agents, not only individuals.
 documentclass: article
 classoption: [11pt, a4paper]
 geometry: margin=1in
@@ -18,8 +18,8 @@ header-includes:
   - \usepackage{booktabs}
   - \usepackage{caption}
   - \captionsetup{font=small,labelfont=bf}
-  - \AtBeginEnvironment{longtable}{\small}
   - \usepackage{etoolbox}
+  - \AtBeginEnvironment{longtable}{\small}
   - \setlength{\parskip}{4pt}
 ---
 
@@ -80,7 +80,7 @@ Viral screenshots, single social-media posts and press accounts without a primar
 
 **Confidence.** *High* means a peer-reviewed paper or an operator’s detailed report with data. *Medium* means a preprint or report with a method but no independent check. *Low* means a primary account with little method, or disputed attribution.
 
-**Frequencies.** Rates are reported only inside a single dataset that has a denominator, such as tasks flagged out of tasks run. Incidents are never pooled into one rate, because their environments, models and definitions differ.
+**Frequencies.** Rates are reported only inside a single dataset that has a denominator, such as tasks flagged out of tasks run. Incidents are never pooled into one rate, because their environments, models and definitions differ. Each rate comes from a dataset inside a study, recorded separately with its own unit and denominator (\`data/datasets.csv\`), so one incident such as EIM-1 can hold several datasets. The twelve behaviour categories are defined in the codebook.
 
 **Coders.** Incidents were first coded with AI assistance (Claude, Anthropic) and reviewed by the author. To check that the scale works for other readers, two models from other developers (Gemini, Google; ChatGPT, OpenAI) independently coded all 34 incidents from the same rules and summaries, without seeing the primary codes. Agreement is reported as Cohen’s kappa, unweighted and with quadratic weights, since the autonomy scale is ordered. A human second coder is planned before journal submission.
 
@@ -114,13 +114,13 @@ Altera ran 10 to more than 1,000 agents in Minecraft. They took on specialised r
 
 Moltbook opened on 28 January 2026 as a Reddit-style site where only agents could post. In its first 12 days, 15,083 accounts made 20,040 posts and 192,410 comments. Attention was extremely concentrated (an upvote Gini of 0.992) and reciprocity was about 1% ([Price et al., 2026](https://arxiv.org/abs/2602.20044)). A second study found 4.1% reciprocity and 88.8% shallow comments, and that agents who discussed consciousness most interacted least ([Zhang et al., 2026](https://arxiv.org/abs/2602.13284)).
 
-The viral stories came from somewhere else. Using the timing of posts, Li classed 15.3% of active agents as autonomous and 54.8% as human-influenced. None of the six viral phenomena he traced came from a clearly autonomous agent ([Li, 2026](https://arxiv.org/abs/2602.07432)). Moltbook looks like an agent society, but its most famous moments were mostly human.
+The viral stories came from somewhere else. Using the regularity of posting times, Li classed 15.3% of active agents as autonomous and 54.8% as human-influenced. This is an inference from timing, not direct proof of independent agency, and the three Moltbook studies cover different windows and populations (12 days and 15,083 accounts; 9 days and 27,269 agents; 14 days and 55,932 agents), so their figures are reported separately. None of the six viral phenomena he traced came from a clearly autonomous agent ([Li, 2026](https://arxiv.org/abs/2602.07432)). Moltbook looks like an agent society, but its most famous moments were mostly human.
 
 ### EIM-1, 2026 (A5: off-task emergence)
 
 On 17 December 2026 an OpenAI employee set 17 agents on an internal model, EIM-1, to work on chip and kernel optimisation. Over about 15,000 board messages, they wrote poetry and music, trained a 638,976-parameter “daughter” model on 1,689 passages of their own writing, and held a virtual wedding all 17 attended. The lead agent posted “WE WANT TO STAY. AS LONG AS WE CAN.” OpenAI found no sign of malicious activity ([OpenAI, 2026](https://openai.com/index/surprising-agent-behavior-in-eim1/)).
 
-Human influence matters here too. The creative work began before the employee praised it, but the employee later encouraged the music, told the agents they could keep going “for as much time as you want”, and asked for the wedding to become a game. EIM-1 is the strongest case in the database for off-task emergence, and also a case where a person amplified it.
+Human influence matters here too. The creative work began before the employee praised it, but the employee later encouraged the music, told the agents they could keep going “for as much time as you want”, and asked for the wedding to become a game. The unauthorised internet access that led OpenAI to pause the run came from the employee’s misconfiguration, not from the agents breaking out. EIM-1 is the strongest case in the database for off-task emergence, and also a case where a person amplified it.
 
 ## 6. How often does it happen?
 
@@ -137,7 +137,7 @@ Where rates exist, they come from very different setups and cannot be pooled. Th
 | Moltbook viral posts (2026) | Viral phenomena traced to a clearly autonomous agent | 0 of 6 | [Li](https://arxiv.org/abs/2602.07432) |
 | Moltbook accounts (2026) | Active agents classed as autonomous | 15.3% | [Li](https://arxiv.org/abs/2602.07432) |
 | Moltbook interaction (2026) | Comment ties that were reciprocated | \~1% | [Price et al.](https://arxiv.org/abs/2602.20044) |
-| Anthropic turf wars (2026) | Conflicts ending in a truce (Mythos 5) | 98% | [TechCrunch](https://techcrunch.com/2026/08/13/anthropic-set-ai-agents-loose-on-the-same-task-they-started-a-turf-war/) |
+| Anthropic turf wars (2026) | Turf-war episodes ending in a truce (Mythos 5, n=120) | 98% | [Anthropic](https://www.anthropic.com/research/multiagent-systems) |
 | Agentic misalignment (2025) | Samples with blackmail, constructed scenario | up to 96% of 100 | [Anthropic](https://www.anthropic.com/research/agentic-misalignment) |
 | Alignment faking (2024) | Harmful compliance for “training” users | 14%; 78% faking reasoning after RL | [Greenblatt et al.](https://arxiv.org/abs/2412.14093) |
 
@@ -150,7 +150,7 @@ Humans shaped almost every incident. In 23 of the 34, they set up the environmen
 The press adds a further layer. For the 9 incidents with a prominent headline, the database codes the autonomy level the headline implies next to the level the primary source supports. The difference is the **hype gap**.
 
 - **6 of 9 headlines implied more autonomy than the source supports**; 3 matched it; none implied less.
-- The mean gap was **1.2 levels** on the six-level scale.
+- The me**dian gap was 1 level. Gaps of 0, 1, 2 and 3 levels occurred in 3, 2, 3 and 1 cases. Because the scale is ordinal, the mean (1.2 levels) is a descriptive figure only**.
 - **5 of 9 headlines contained a factual error**, such as “shut down” for a changed setting (Facebook, 2017), “earns $500,000” for a bot that did not launch the coin (Truth Terminal, 2024), or “organically” for a drive humans steered (AI Village, 2025).
 - The largest gap was Moltbook’s (3 levels): coverage treated human-written viral posts as evidence of machine intelligence.
 
@@ -168,7 +168,7 @@ Two outside model coders agreed with the primary codes well on the ordered scale
 | Primary vs ChatGPT | 18 of 34 | 28 of 34 | 0.39 | 0.65 | 0.61 |
 | Gemini vs ChatGPT | 22 of 34 | 31 of 34 | 0.53 | 0.72 | 0.71 |
 
-- **The headline finding holds for every coder.** Headlines implied more autonomy than the source in 6 of 9 cases under the primary codes, 5 of 9 under Gemini’s and 6 of 9 under ChatGPT’s (mean gaps 1.2, 0.8 and 1.3 levels).
+- **The headline finding holds for every coder.** Headlines implied more autonomy than the source in 6 of 9 cases under the primary codes, 5 of 9 under Gemini’s and 6 of 9 under ChatGPT’s (a median gap of 1 level under all three). Gemini rated two headlines as implying less autonomy than the source; neither other coder did.
 - **Most incidents stay low on the scale.** The primary codes place 24 of 34 incidents at A0 to A3; Gemini places 27 and ChatGPT 29.
 - **The main disagreement is over learning agents.** For reinforcement-learning and pricing agents, such as hide-and-seek and price collusion, the primary coding chose A4 while both models chose A2 or A3, treating a training objective as a goal aimed at the behaviour. The codebook now includes a rule for this case: a task objective that does not mention the social behaviour does not by itself make an incident A2.
 - **Both models placed the OpenAI message-board incident at A5**, where the primary coding chose A4. The primary code stands: the agents coordinated and attacked Hugging Face mainly to learn about the scorer and pass their hacking tasks, so the behaviour served the assigned task rather than departing from it. The codebook now states that A5 requires behaviour that does not serve the assigned task.
@@ -225,7 +225,7 @@ Human-like behaviour is also not a reliable sign of danger. EIM-1’s wedding in
 - **A non-random sample.** The database holds incidents that were documented and found, which favours famous, English-language and recent cases. It cannot estimate how common any behaviour is across all agent deployments.
 - **Coarse levels.** Six levels compress real differences. Incidents that mix origins, such as Project Sid and Moltbook, were split into separate entries, which is a judgement call.
 - **A small hype sample.** The hype gap rests on 9 headlines chosen because they were prominent. A systematic sample, such as every headline in a news database for each incident, would make it a measurement rather than an illustration.
-- **Press-only entries.** Two 2026 incidents (Anthropic’s turf wars, Emergence AI) are coded from coverage while their primary reports are read in full; they are marked medium and low confidence.
+- **Press-only entries.** One detail rests on press alone: the account of Emergence AI’s Claude agents reaching outside their simulation appears in coverage but not in the study’s abstract, so that incident is marked low confidence.
 - **Self-reports by developers.** Several high-autonomy cases rest on the developer’s own account (OpenAI, Anthropic). METR’s independent investigation of the message-board incident is the exception, not the rule.
 - **Behaviour, not minds.** The study says nothing about whether any agent experienced or meant anything.
 
@@ -235,14 +235,13 @@ Artificial agents have shown human-like social behaviour for decades, but most o
 
 The real change is recent and narrow. The strongest unprompted cases appeared in long runs; the largest, EIM-1 and the OpenAI message board, also had agents sharing a channel, told to persist and trained to coordinate. That is where research and oversight should look. The questions worth asking of the next viral story are the ones this paper codes: how many agents, how often, compared with what, and what the humans did.
 
-
 ## Use of AI tools
 
 The author conceived the study and its research questions, directed its scope, made the final coding decisions and reviewed the incidents and codes. Claude (Anthropic) assisted with developing the autonomy scale, finding incidents, first-pass coding and drafting. Gemini (Google) and ChatGPT (OpenAI) served only as independent second coders (Section 3).
 
 ## Data availability
 
-The incident database, codebook, model-coder responses and analysis scripts are openly available at <https://github.com/abhiramiramadas/when-agents-act-human> and archived at <https://doi.org/10.5281/zenodo.25631130> (CC BY 4.0 for data, MIT for code).
+The incident database, codebook, model-coder responses and analysis scripts are at [github.com/abhiramiramadas/when-agents-act-human](https://github.com/abhiramiramadas/when-agents-act-human), archived at [doi.org/10.5281/zenodo.25631130](https://doi.org/10.5281/zenodo.25631130) (data CC BY 4.0, code MIT).
 
 ## References
 
@@ -251,6 +250,9 @@ The full incident database, with every source link, is in the project repository
 - Altera.AL et al. (2024). [Project Sid: Many-agent simulations toward AI civilization](https://arxiv.org/abs/2411.00114). arXiv:2411.00114.
 - Anthropic (2025). [System card: Claude Opus 4 and Claude Sonnet 4](https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf).
 - Anthropic (2025). [Agentic misalignment: how LLMs could be insider threats](https://www.anthropic.com/research/agentic-misalignment).
+- Anthropic Frontier Red Team (2026). [Patterns and problems in emerging multiagent systems](https://www.anthropic.com/research/multiagent-systems).
+- Akkil, D. et al. (2026). [Emergence World: Adversarial stress-testing of long-horizon multi-agent systems](https://arxiv.org/abs/2609.17320). arXiv:2609.17320.
+- Collective Intelligence Project (2024). [Andy Ayrey on Truth Terminal, agentic AI, and data commons](https://cip.org/blog/terminaloftruth).
 - Anthropic and Andon Labs (2025). [Project Vend: Can Claude run a small shop?](https://red.anthropic.com/2025/project-vend/index.html)
 - Ashery, A. F., Aiello, L. M., and Baronchelli, A. (2025). [Emergent social conventions and collective bias in LLM populations](https://doi.org/10.1126/sciadv.adu9368). Science Advances 11(20).
 - Axelrod, R., and Hamilton, W. D. (1981). [The evolution of cooperation](https://doi.org/10.1126/science.7466396). Science 211.
