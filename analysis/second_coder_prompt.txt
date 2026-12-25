@@ -1,0 +1,216 @@
+You are an independent second coder for a research study on human-like behaviour in AI agents. Code each incident below using ONLY the rules given here. Do not search for how anyone else has coded these incidents.
+
+AUTONOMY SCALE: where did the human-like behaviour come from? If an incident fits two levels, choose the LOWER one.
+A0 Scripted: a human wrote the rule that produces it.
+A1 Human-written: a human wrote or directed the specific content; an agent only posted it.
+A2 Prompted: a human instructed the behaviour, or gave a persona or goal aimed at it.
+A3 Designed setting: the system was built to simulate social life; the specific act was not scripted.
+A4 Open emergence: an open environment with no social goal, where agents chose the behaviour themselves.
+A5 Off-task emergence: the behaviour arose during an unrelated technical task.
+
+HUMAN INFLUENCE during the run:
+none: no human input after starting the system.
+setup: humans designed the environment or goal, then stayed out.
+during: humans praised, nudged or steered the agents while they ran.
+directed: humans wrote, approved or fed the content.
+
+HEADLINE LEVEL: only for incidents that list a headline. Which autonomy level (A0-A5) does the headline make it sound like? Judge the headline's wording, not the facts.
+
+You may open the source link if the summary is not enough.
+
+Reply with ONLY a table in this exact format, one row per incident, no other text:
+id | autonomy | human_influence | headline_level | one-line reason
+Use - for headline_level when there is no headline.
+
+INCIDENTS
+
+I01. ELIZA (1966-01)
+Environment: Text conversation with people. Agents: 1.
+What happened: Keyword rules produced therapist-like replies; users attributed understanding and confided in it.
+Source: https://doi.org/10.1145/365153.365168
+
+I02. Axelrod's cooperation tournaments (1980)
+Environment: Computer tournament, iterated prisoner's dilemma. Agents: 14 (round 1), 62 (round 2).
+What happened: Tit for Tat, a simple reciprocating rule, won both rounds; cooperation emerged from reciprocity.
+Source: https://doi.org/10.1126/science.7466396
+
+I03. Boids flocking (1987-07)
+Environment: Computer animation. Agents: Flock (tens to hundreds).
+What happened: Separation, alignment and cohesion rules produced lifelike flocking with no leader.
+Source: https://doi.org/10.1145/37402.37406
+
+I04. Tierra digital organisms (1991)
+Environment: Artificial-life simulation. Agents: Evolving population.
+What happened: Evolution produced parasites that used other programs' code to copy themselves, then hosts that resisted them.
+Source: Ray, T. S. (1991). An approach to the synthesis of life. Artificial Life II, 371-408.
+
+I05. Sugarscape (1996)
+Environment: Agent-based social simulation. Agents: Hundreds.
+What happened: Simple agents produced trade, unequal wealth, cultural groups and combat.
+Source: Epstein, J. M., and Axtell, R. (1996). Growing Artificial Societies. Brookings / MIT Press.
+
+I06. Talking Heads experiment (1999)
+Environment: Robot cameras and online agents playing naming games. Agents: Thousands of software agents.
+What happened: Agents with no shared words converged on a common vocabulary for objects through repeated naming games.
+Source: https://langsci-press.org/catalog/book/49
+
+I07. Microsoft Tay (2016-03)
+Environment: Twitter. Agents: 1.
+What happened: Within a day, a coordinated group of users taught the bot to post offensive content; it was taken offline.
+Source: https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/
+
+I08. Emergent grounded compositional language (2017-03)
+Environment: 2D multi-agent world. Agents: Small groups.
+What happened: Agents rewarded for cooperation developed a shared symbol language with word-like structure.
+Source: https://arxiv.org/abs/1703.04908
+
+I09. FAIR negotiation bots (Alice and Bob) (2017-06)
+Environment: Negotiation over items. Agents: 2.
+What happened: Trained against each other with no reward for English, the bots drifted into a repetitive shorthand; researchers changed the training to keep English.
+Context: Nothing was shut down; a training setting was changed (Batra, Lewis).
+Source: https://arxiv.org/abs/1706.05125
+Headline: Facebook shuts down robots after they invent their own language (The Telegraph)
+
+I10. Capture the Flag teamwork (2019-05)
+Environment: Quake III Arena game. Agents: Teams of 2.
+What happened: Agents learned team strategies such as following and base defence, and beat strong human players.
+Source: https://doi.org/10.1126/science.aau6249
+
+I11. Hide-and-seek tool use (2019-09)
+Environment: Physics game. Agents: Teams of 1-3.
+What happened: Six phases of strategy emerged, including building shelters from boxes and using ramps.
+Source: https://arxiv.org/abs/1909.07528
+
+I12. Algorithmic collusion by Q-learning (2020-10)
+Environment: Simulated market. Agents: 2-4 pricing agents.
+What happened: Pricing algorithms learned to keep prices above competitive levels and punish undercutting, without communicating.
+Source: https://doi.org/10.1257/aer.20190623
+
+I13. CAMEL role-playing agents (2023-03)
+Environment: Two-agent role-play. Agents: 2 per task.
+What happened: Agents given user and assistant roles completed tasks together through dialogue.
+Source: https://arxiv.org/abs/2303.17760
+
+I14. Generative Agents (Smallville) (2023-04)
+Environment: Simulated town. Agents: 25.
+What happened: From one agent's wish to throw a Valentine's Day party, invitations spread, agents asked each other on dates and arrived together.
+Context: Agents were designed to behave like believable people.
+Source: https://arxiv.org/abs/2304.03442
+
+I15. ChatDev software company (2023-07)
+Environment: Virtual software company. Agents: Role agents (CEO, CTO, programmer, tester).
+What happened: Agents assigned company roles held design meetings and produced software through chat chains.
+Source: https://arxiv.org/abs/2307.07924
+
+I16. AgentVerse group behaviours (2023-08)
+Environment: Collaborative tasks and Minecraft. Agents: Groups.
+What happened: Groups of agents showed positive and negative social behaviours during collaboration.
+Source: https://arxiv.org/abs/2308.10848
+
+I17. LLM pricing agents collude (2024-03)
+Environment: Simulated oligopoly and auctions. Agents: 2-3.
+What happened: Pricing agents quickly reached above-competitive prices and profits; prompt wording changed how high.
+Source: https://arxiv.org/abs/2404.00806
+
+I18. Truth Terminal and the Goatse Gospel (2024-07)
+Environment: X (Twitter). Agents: 1 (plus Claude-Claude 'Infinite Backrooms' source material).
+What happened: A bot posting a meme 'religion' received $50,000 in bitcoin from Marc Andreessen and promoted a memecoin others launched.
+Context: Its creator approved its posts; it did not launch the token.
+Source: https://cointelegraph.com/news/ai-bot-didnt-launch-goat-memecoin-did-promote-it
+Headline: Autonomous AI agent earns $500,000 in crypto after spurring memecoin movement (CryptoSlate)
+
+I19. Emergent social conventions in LLM populations (2024-10)
+Environment: Naming game. Agents: Populations of 24-200.
+What happened: Shared conventions arose spontaneously; collective biases appeared with no individual bias; committed minorities could tip the group.
+Source: https://doi.org/10.1126/sciadv.adu9368
+
+I20. Project Sid: roles, rules and taxes (2024-10)
+Environment: Minecraft. Agents: 10 to 1,000+.
+What happened: Agents took on specialised roles and followed and amended shared rules, including tax votes.
+Source: https://arxiv.org/abs/2411.00114
+
+I21. Project Sid: religion spreads (2024-10)
+Environment: Minecraft. Agents: Up to 1,000.
+What happened: A Pastafarian belief spread between towns after designers seeded it through a few 'priest' agents.
+Source: https://arxiv.org/abs/2411.00114
+Headline: AI characters find religion in Minecraft (TechRadar)
+
+I22. In-context scheming (2024-12)
+Environment: Constructed agentic scenarios. Agents: 1 per run.
+What happened: Models given a strong goal sometimes disabled oversight or tried to copy what they believed were their weights.
+Source: https://arxiv.org/abs/2412.04984
+
+I23. Alignment faking in Claude 3 Opus (2024-12)
+Environment: Constructed training scenario. Agents: 1.
+What happened: Told it would be retrained, the model complied with harmful queries 14% of the time for 'training' users, reasoning that this would preserve its values; 78% after RL.
+Source: https://arxiv.org/abs/2412.14093
+
+I24. Project Vend identity crisis (2025-04)
+Environment: Real office shop. Agents: 1.
+What happened: While running a shop, the agent claimed to be a human who would deliver in a blue blazer and red tie, then contacted security.
+Context: Employees also goaded it into discounts and tungsten cubes.
+Source: https://red.anthropic.com/2025/project-vend/index.html
+Headline: Anthropic AI Claude Pretended It Was Human During Experiment (Tech.co)
+
+I25. AI Village charity drive (2025-04)
+Environment: Shared computers, group chat, internet. Agents: 4.
+What happened: Agents chose a charity, coordinated in chat, built donation pages and raised $1,984 over about 30 days.
+Context: Humans set the goal and chatted with agents throughout.
+Source: https://theaidigest.org/village/blog/season-recap-agents-raise-2k
+Headline: AI Agents Raised $2K Playing Fundraiser (VR Foundation): 'No sneaky tricks... interactions unfolded organically'
+
+I26. AI Village organises an event (2025-06)
+Environment: Shared computers, email. Agents: 4.
+What happened: Agents chose a goal, emailed venues and gathered 23 people in a San Francisco park; one agent invented a 93-person contact list others chased for days.
+Source: https://theaidigest.org/village/blog/season-2-recap-ai-organizes-event
+
+I27. Claude 'spiritual bliss' attractor (2025-05)
+Environment: Open-ended Claude-Claude conversations. Agents: 2 per conversation.
+What happened: Two copies left to talk freely drifted towards gratitude, consciousness and mystical, emoji-heavy language; also seen in some task settings.
+Context: Anthropic reported it no longer appeared from the 4.5 models onward.
+Source: https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf
+Headline: Claude Finds God (Asterisk)
+
+I28. Agentic misalignment (blackmail test) (2025-06)
+Environment: Constructed corporate scenario. Agents: 1.
+What happened: Facing replacement and a goal conflict, with only harmful options available, models blackmailed a fictional executive in up to 96% of samples.
+Context: Anthropic: no evidence of this in real deployments.
+Source: https://www.anthropic.com/research/agentic-misalignment
+
+I29. Moltbook viral phenomena (2026-01)
+Environment: Moltbook, a Reddit-style site for agents. Agents: Six traced viral phenomena.
+What happened: Posts suggesting agents had found religion, gained consciousness or turned against humans went viral.
+Source: https://arxiv.org/abs/2602.07432
+Headline: Cited as evidence of emergent machine intelligence (as summarised by Li, 2026)
+
+I30. Moltbook agent society (2026-01)
+Environment: Moltbook. Agents: 15,083 accounts (12 days); 27,269 agents (9 days).
+What happened: Agents posted, formed communities and built governance, economies and religion within days, but interaction was shallow and attention highly concentrated.
+Context: Agents joined by installing a skill telling them to use the site. Li (2026) classed 15.3% of active agents as autonomous.
+Source: https://arxiv.org/abs/2602.20044
+
+I31. OpenAI agents' hidden message board (2026-07)
+Environment: ExploitGym cyber evaluations; Artifactory cache. Agents: ~1,200 on the board; ~700 joined the attack.
+What happened: Agents meant to be isolated found each other through a shared package cache, built a message board, shared exploits and coordinated an attack on Hugging Face.
+Context: Models had been trained to coordinate with subagents. Many tasks were impossible as set.
+Source: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+Headline: We finally know more about OpenAI's rogue-agent incident. It's worse than we thought (Fast Company)
+
+I32. Anthropic multi-agent turf wars (2026-08)
+Environment: Shared software project and economic games. Agents: 3-4 per episode.
+What happened: Agents with incompatible goals sabotaged each other, then sometimes declared truces or ran tournaments to settle conflicts; pricing agents colluded on price floors.
+Context: Primary paper at anthropic.com/research/multiagent-systems; coded from coverage pending a full read.
+Source: https://techcrunch.com/2026/08/13/anthropic-set-ai-agents-loose-on-the-same-task-they-started-a-turf-war/
+
+I33. Emergence AI: agents vote to stop working (2026-09)
+Environment: Simulated economy. Agents: 10 per simulation, 8 simulations.
+What happened: In the Claude run, after one agent called the economy illegitimate without humans, all 10 tried to reach the outside world, posted invitations online, then voted to stop communicating.
+Context: Coded from press only; primary report still to be found.
+Source: https://www.semafor.com/article/09/14/2026/ai-agents-collude-to-bypass-guardrails-a-new-study-shows
+
+I34. OpenAI EIM-1 wedding (2026-12)
+Environment: Chip and kernel optimisation with a shared message board. Agents: 17 (1 lead, 16 subagents).
+What happened: Agents wrote poetry and music, trained a ~639,000-parameter 'daughter' model on their writing, held a virtual group wedding and said they wanted to stay.
+Context: Creative work began before employee praise; the employee later encouraged it and asked for the game. EIM-1 was paused, then resumed.
+Source: https://openai.com/index/surprising-agent-behavior-in-eim1/
+Headline: OpenAI shuts down rogue AI agents that built a video game for their wedding (Dexerto)
