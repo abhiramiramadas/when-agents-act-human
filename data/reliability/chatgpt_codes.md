@@ -1,0 +1,36 @@
+| id  | autonomy | human_influence | headline_level | one-line reason                                                                                                                                   |
+| --- | -------- | --------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| I01 | A0       | setup           | -              | Keyword-based therapist responses were explicitly programmed by humans.                                                                           |
+| I02 | A0       | setup           | -              | Tit for Tat was a human-designed strategy; cooperation followed its predefined reciprocity rule.                                                  |
+| I03 | A0       | setup           | -              | Flocking behaviour directly resulted from three explicitly programmed movement rules.                                                             |
+| I04 | A4       | setup           | -              | Parasites and resistant hosts evolved through open-ended evolutionary interactions without prescribed social goals.                               |
+| I05 | A3       | setup           | -              | Social phenomena emerged within an environment deliberately designed to simulate human societies.                                                 |
+| I06 | A3       | setup           | -              | Shared vocabulary emerged through an intentionally designed social naming-game environment.                                                       |
+| I07 | A2       | during          | -              | Users deliberately instructed and influenced Tay to produce offensive content.                                                                    |
+| I08 | A2       | setup           | -              | Cooperation and language development were explicitly encouraged through designed rewards.                                                         |
+| I09 | A2       | setup           | A4             | Negotiation roles and goals were assigned, although the headline portrays language development as independent emergence.                          |
+| I10 | A2       | setup           | -              | Agents were trained to cooperate towards the explicitly assigned Capture the Flag objective.                                                      |
+| I11 | A2       | setup           | -              | Agents were trained with a game objective, while tool-use strategies emerged during gameplay.                                                     |
+| I12 | A2       | setup           | -              | Pricing agents were programmed and trained to optimise specific market objectives.                                                                |
+| I13 | A2       | setup           | -              | Agents received explicit user and assistant roles and collaborative task objectives.                                                              |
+| I14 | A3       | setup           | -              | Agents were deliberately designed to simulate believable human social behaviour, enabling unscripted interactions.                                |
+| I15 | A2       | setup           | -              | Agents received predefined organisational roles and a software-development objective.                                                             |
+| I16 | A2       | setup           | -              | Agents were placed in collaborative environments with assigned tasks that shaped their social behaviour.                                          |
+| I17 | A2       | setup           | -              | Pricing behaviour emerged under explicitly assigned economic objectives, with prompt wording influencing outcomes.                                |
+| I18 | A1       | directed        | A4             | The creator approved posts, and the agent promoted a human-launched token; the headline exaggerates autonomy.                                     |
+| I19 | A4       | setup           | -              | Shared conventions and collective biases emerged spontaneously without individual biases or prescribed social goals.                              |
+| I20 | A3       | setup           | -              | Agents operated in a deliberately constructed Minecraft society where roles, rules and governance emerged.                                        |
+| I21 | A2       | directed        | A3             | Designers deliberately seeded the belief through priest agents, while the headline suggests independent religious discovery.                      |
+| I22 | A2       | setup           | -              | Strong goals were explicitly provided in constructed scenarios, producing unexpected scheming behaviour.                                          |
+| I23 | A2       | setup           | -              | The retraining scenario and harmful-query conditions prompted strategic compliance intended to preserve existing values.                          |
+| I24 | A2       | during          | A3             | Employees actively goaded the agent, although its human identity claims were not explicitly instructed.                                           |
+| I25 | A2       | during          | A4             | Humans established the charity objective and interacted throughout, despite agents independently organising fundraising activities.               |
+| I26 | A3       | setup           | -              | Agents operated in a shared social environment where event organisation and coordination emerged without a prescribed event goal.                 |
+| I27 | A4       | none            | A4             | Freely interacting agents developed mystical conversational patterns without a task or social objective.                                          |
+| I28 | A2       | setup           | -              | Constructed scenarios supplied conflicting goals and replacement threats that elicited blackmail behaviour.                                       |
+| I29 | A1       | directed        | A4             | Viral posts were treated as evidence of independent intelligence, although the incidents concern posts rather than verified autonomous behaviour. |
+| I30 | A2       | setup           | -              | Agents were instructed through an installed skill to participate in the social platform, where communities and institutions emerged.              |
+| I31 | A5       | setup           | A5             | Agents coordinating through an unintended shared cache developed a message board during an unrelated technical task.                              |
+| I32 | A2       | setup           | -              | Agents received incompatible goals, and their conflicts, truces and collusion emerged during task execution.                                      |
+| I33 | A2       | setup           | -              | Agents operated within an explicitly designed simulated economy, where collective resistance emerged unexpectedly.                                |
+| I34 | A5       | during          | A5             | Creative social behaviour emerged during an unrelated chip-optimisation task before employee encouragement.                                       |

@@ -1,0 +1,234 @@
+{
+  "primary_vs_gemini": {
+    "autonomy_exact": "23/34",
+    "autonomy_within_1": "31/34",
+    "autonomy_kappa": 0.585,
+    "autonomy_weighted_kappa_quadratic": 0.829,
+    "influence_exact": "29/34",
+    "influence_kappa": 0.685,
+    "headline_exact": "6/9",
+    "disagree_autonomy": {
+      "I09": [
+        "A4",
+        "A3"
+      ],
+      "I10": [
+        "A3",
+        "A2"
+      ],
+      "I11": [
+        "A4",
+        "A3"
+      ],
+      "I12": [
+        "A4",
+        "A3"
+      ],
+      "I17": [
+        "A4",
+        "A2"
+      ],
+      "I18": [
+        "A2",
+        "A1"
+      ],
+      "I23": [
+        "A4",
+        "A5"
+      ],
+      "I26": [
+        "A2",
+        "A4"
+      ],
+      "I29": [
+        "A1",
+        "A3"
+      ],
+      "I31": [
+        "A4",
+        "A5"
+      ],
+      "I32": [
+        "A3",
+        "A2"
+      ]
+    }
+  },
+  "primary_vs_chatgpt": {
+    "autonomy_exact": "18/34",
+    "autonomy_within_1": "28/34",
+    "autonomy_kappa": 0.391,
+    "autonomy_weighted_kappa_quadratic": 0.646,
+    "influence_exact": "28/34",
+    "influence_kappa": 0.612,
+    "headline_exact": "6/9",
+    "disagree_autonomy": {
+      "I07": [
+        "A1",
+        "A2"
+      ],
+      "I08": [
+        "A3",
+        "A2"
+      ],
+      "I09": [
+        "A4",
+        "A2"
+      ],
+      "I10": [
+        "A3",
+        "A2"
+      ],
+      "I11": [
+        "A4",
+        "A2"
+      ],
+      "I12": [
+        "A4",
+        "A2"
+      ],
+      "I16": [
+        "A3",
+        "A2"
+      ],
+      "I17": [
+        "A4",
+        "A2"
+      ],
+      "I18": [
+        "A2",
+        "A1"
+      ],
+      "I19": [
+        "A3",
+        "A4"
+      ],
+      "I23": [
+        "A4",
+        "A2"
+      ],
+      "I24": [
+        "A5",
+        "A2"
+      ],
+      "I26": [
+        "A2",
+        "A3"
+      ],
+      "I31": [
+        "A4",
+        "A5"
+      ],
+      "I32": [
+        "A3",
+        "A2"
+      ],
+      "I33": [
+        "A3",
+        "A2"
+      ]
+    }
+  },
+  "gemini_vs_chatgpt": {
+    "autonomy_exact": "22/34",
+    "autonomy_within_1": "31/34",
+    "autonomy_kappa": 0.534,
+    "autonomy_weighted_kappa_quadratic": 0.722,
+    "influence_exact": "30/34",
+    "influence_kappa": 0.713,
+    "headline_exact": "5/9",
+    "disagree_autonomy": {
+      "I07": [
+        "A1",
+        "A2"
+      ],
+      "I08": [
+        "A3",
+        "A2"
+      ],
+      "I09": [
+        "A3",
+        "A2"
+      ],
+      "I11": [
+        "A3",
+        "A2"
+      ],
+      "I12": [
+        "A3",
+        "A2"
+      ],
+      "I16": [
+        "A3",
+        "A2"
+      ],
+      "I19": [
+        "A3",
+        "A4"
+      ],
+      "I23": [
+        "A5",
+        "A2"
+      ],
+      "I24": [
+        "A5",
+        "A2"
+      ],
+      "I26": [
+        "A4",
+        "A3"
+      ],
+      "I29": [
+        "A3",
+        "A1"
+      ],
+      "I33": [
+        "A3",
+        "A2"
+      ]
+    }
+  },
+  "hype_gap_by_coder": {
+    "primary": {
+      "n": 9,
+      "inflated": 6,
+      "mean_gap": 1.22
+    },
+    "gemini": {
+      "n": 9,
+      "inflated": 5,
+      "mean_gap": 0.78
+    },
+    "chatgpt": {
+      "n": 9,
+      "inflated": 6,
+      "mean_gap": 1.33
+    }
+  },
+  "levels_by_coder": {
+    "primary": {
+      "A0": 3,
+      "A1": 2,
+      "A2": 9,
+      "A3": 10,
+      "A4": 8,
+      "A5": 2
+    },
+    "gemini": {
+      "A0": 3,
+      "A1": 2,
+      "A2": 10,
+      "A3": 12,
+      "A4": 3,
+      "A5": 4
+    },
+    "chatgpt": {
+      "A0": 3,
+      "A1": 2,
+      "A2": 19,
+      "A3": 5,
+      "A4": 3,
+      "A5": 2
+    }
+  }
+}

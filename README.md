@@ -22,7 +22,7 @@ Most papers study one case: Smallville, Moltbook or EIM-1. This project puts eve
 - 20 of 34 report a rate for the behaviour itself.
 - Of 9 prominent headlines, 6 implied more autonomy than the source supports (mean gap 1.2 levels), and 5 contained a factual error.
 
-These are first measurements from one coder. See the limitations in the paper.
+Two outside model coders (Gemini, ChatGPT) agreed with the primary codes at weighted kappa 0.83 and 0.65, and both reproduced the hype-gap finding. Coding was AI-assisted; a human second coder is still planned. See the limitations in the paper.
 
 ## Files
 

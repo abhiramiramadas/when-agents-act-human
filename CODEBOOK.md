@@ -51,6 +51,8 @@ Where did the human-like behaviour come from? When evidence fits two levels, cod
 | A4 | Open emergence | Open environment, no social goal; agents chose the behaviour |
 | A5 | Off-task emergence | The behaviour arose during an unrelated technical task |
 
+A task objective that does not mention the social behaviour (win the game, maximise profit) does not by itself make an incident A2. Code A2 only when the instruction, persona or goal points at the human-like behaviour itself.
+
 Incidents mixing origins are split (for example Project Sid's roles, A3, and its seeded religion, A2).
 
 ## Human influence during the run
@@ -72,4 +74,4 @@ Incidents mixing origins are split (for example Project Sid's roles, A3, and its
 
 ## Reliability
 
-All incidents are currently coded by one person. Before submission, a second coder should independently code a random 30% sample; report Cohen's kappa for `autonomy` and `headline_level`.
+Primary codes were made with AI assistance (Claude) and reviewed by the author. Two models from other developers coded all 34 incidents from `analysis/second_coder_prompt.txt`; their codes are in `data/reliability/`, and `analysis/reliability.py` computes agreement (weighted kappa 0.83 with Gemini, 0.65 with ChatGPT). A human second coder on a random 30% sample is still planned.
