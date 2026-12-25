@@ -238,7 +238,7 @@ The real change is recent and narrow. The strongest unprompted cases appeared in
 
 ## Use of AI tools
 
-The incidents were first identified and coded with the help of Claude (Anthropic), and the text was drafted with its assistance. The author reviewed every incident, code and claim against its primary source and takes responsibility for the content. Gemini (Google) and ChatGPT (OpenAI) were used only as independent second coders, as described in Section 3.
+The author conceived the study and its research questions, directed its scope, made the final coding decisions and reviewed the incidents and codes. Claude (Anthropic) assisted with developing the autonomy scale, finding incidents, first-pass coding and drafting. Gemini (Google) and ChatGPT (OpenAI) served only as independent second coders (Section 3).
 
 ## Data availability
 
