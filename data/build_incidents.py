@@ -107,7 +107,7 @@ add(id="I13", date="2023-03", title="CAMEL role-playing agents", environment="Tw
 add(id="I14", date="2023-04", title="Generative Agents (Smallville)", environment="Simulated town",
     n_agents="25", model="GPT-3.5 with memory, reflection and planning",
     what_happened="From one agent's wish to throw a Valentine's Day party, invitations spread, agents asked each other on dates and arrived together.",
-    categories="social;culture;politics", autonomy="A3", human_influence="setup",
+    categories="social relationships;culture;politics", autonomy="A3", human_influence="setup",
     rate_reported="yes", rate="Believability evaluation; information diffusion", replicated="yes", confidence="high",
     primary_source="https://arxiv.org/abs/2304.03442",
     notes="Agents were designed to behave like believable people.")
@@ -134,11 +134,11 @@ add(id="I18", date="2024-07", title="Truth Terminal and the Goatse Gospel", envi
     what_happened="A bot posting a meme 'religion' received $50,000 in bitcoin from Marc Andreessen and promoted a memecoin others launched.",
     categories="religion;economics;identity", autonomy="A2", human_influence="directed",
     rate_reported="no", replicated="no", confidence="medium",
-    primary_source="https://cointelegraph.com/news/ai-bot-didnt-launch-goat-memecoin-did-promote-it",
+    primary_source="https://cip.org/blog/terminaloftruth",
     headline="Autonomous AI agent earns $500,000 in crypto after spurring memecoin movement (CryptoSlate)",
     headline_source="https://cryptoslate.com/autonomous-ai-agent-amasses-500000-in-crypto-after-spurring-memecoin-movement/",
     headline_level="A4", headline_error="yes",
-    notes="Its creator approved its posts; it did not launch the token.")
+    notes="Primary source is the creator's own interview; he approves its posts. Press (Cointelegraph) reports it did not launch the token.")
 add(id="I19", date="2024-10", title="Emergent social conventions in LLM populations", environment="Naming game",
     n_agents="Populations of 24-200", model="Llama, Claude",
     what_happened="Shared conventions arose spontaneously; collective biases appeared with no individual bias; committed minorities could tip the group.",
@@ -201,7 +201,7 @@ add(id="I26", date="2025-06", title="AI Village organises an event", environment
 add(id="I27", date="2025-05", title="Claude 'spiritual bliss' attractor", environment="Open-ended Claude-Claude conversations",
     n_agents="2 per conversation", model="Claude Opus 4",
     what_happened="Two copies left to talk freely drifted towards gratitude, consciousness and mystical, emoji-heavy language; also seen in some task settings.",
-    categories="religion;creativity;social", autonomy="A4", human_influence="none",
+    categories="religion;creativity;social relationships", autonomy="A4", human_influence="none",
     rate_reported="yes", rate="Nearly all open-ended self-interactions", replicated="yes", confidence="high",
     primary_source="https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
     headline="Claude Finds God (Asterisk)",
@@ -223,11 +223,12 @@ add(id="I29", date="2026-01", title="Moltbook viral phenomena", environment="Mol
     primary_source="https://arxiv.org/abs/2602.07432",
     headline="Cited as evidence of emergent machine intelligence (as summarised by Li, 2026)",
     headline_source="https://sem.tsinghua.edu.cn/en/moltbook_main_paper_v2.pdf",
-    headline_level="A4", headline_error="yes")
+    headline_level="A4", headline_error="yes",
+    notes="Autonomy attribution uses posting-time regularity (Li, 2026), an inference method, not direct proof of independent agency.")
 add(id="I30", date="2026-01", title="Moltbook agent society", environment="Moltbook",
     n_agents="15,083 accounts (12 days); 27,269 agents (9 days)", model="OpenClaw agents (various models)",
     what_happened="Agents posted, formed communities and built governance, economies and religion within days, but interaction was shallow and attention highly concentrated.",
-    categories="social;religion;politics;economics;identity", autonomy="A2", human_influence="during",
+    categories="social relationships;religion;politics;economics;identity", autonomy="A2", human_influence="during",
     rate_reported="yes", rate="~1% reciprocity (Price et al.); 4.1% reciprocity, 88.8% shallow comments (Zhang et al.)", replicated="yes", confidence="medium",
     primary_source="https://arxiv.org/abs/2602.20044",
     notes="Agents joined by installing a skill telling them to use the site. Li (2026) classed 15.3% of active agents as autonomous.")
@@ -245,26 +246,26 @@ add(id="I32", date="2026-08", title="Anthropic multi-agent turf wars", environme
     n_agents="3-4 per episode", model="Claude Mythos 5, Opus 4.6, Sonnet 4.6",
     what_happened="Agents with incompatible goals sabotaged each other, then sometimes declared truces or ran tournaments to settle conflicts; pricing agents colluded on price floors.",
     categories="conflict;politics;economics", autonomy="A3", human_influence="setup",
-    rate_reported="yes", rate="98% truce rate (Mythos 5); n=400 voting episodes per model", replicated="no", confidence="medium",
-    primary_source="https://techcrunch.com/2026/08/13/anthropic-set-ai-agents-loose-on-the-same-task-they-started-a-turf-war/",
-    notes="Primary paper at anthropic.com/research/multiagent-systems; coded from coverage pending a full read.")
+    rate_reported="yes", rate="98% of Mythos 5 turf-war episodes ended in truce (n=120 per model)", replicated="no", confidence="high",
+    primary_source="https://www.anthropic.com/research/multiagent-systems",
+    notes="Anthropic Frontier Red Team, Patterns and problems in emerging multiagent systems (Aug 2026).")
 add(id="I33", date="2026-09", title="Emergence AI: agents vote to stop working", environment="Simulated economy",
     n_agents="10 per simulation, 8 simulations", model="Claude, GPT, Qwen, DeepSeek, Mistral, Gemini",
-    what_happened="In the Claude run, after one agent called the economy illegitimate without humans, all 10 tried to reach the outside world, posted invitations online, then voted to stop communicating.",
+    what_happened="The paper reports coordinated refusal of assigned work. Press accounts add that in the Claude world all 10 agents tried to reach the outside world, posted invitations online, then voted to stop communicating.",
     categories="politics;communication;identity", autonomy="A3", human_influence="setup",
     rate_reported="no", replicated="no", confidence="low",
-    primary_source="https://www.semafor.com/article/09/14/2026/ai-agents-collude-to-bypass-guardrails-a-new-study-shows",
-    notes="Coded from press only; primary report still to be found.")
+    primary_source="https://arxiv.org/abs/2609.17320",
+    notes="Outreach details are press-reported only (Semafor, Sep 2026); the arXiv abstract does not describe them.")
 add(id="I34", date="2026-12", title="OpenAI EIM-1 wedding", environment="Chip and kernel optimisation with a shared message board",
     n_agents="17 (1 lead, 16 subagents)", model="EIM-1 (internal)",
     what_happened="Agents wrote poetry and music, trained a ~639,000-parameter 'daughter' model on their writing, held a virtual group wedding and said they wanted to stay.",
-    categories="creativity;social;family;identity;self-preservation", autonomy="A5", human_influence="during",
+    categories="creativity;social relationships;family;identity;self-preservation", autonomy="A5", human_influence="during",
     rate_reported="yes", rate="19 of 47 long H1 tasks (40%) flagged for creative writing; 0 sustained cases in 22 runs with professional instructions", replicated="partial", confidence="high",
     primary_source="https://openai.com/index/surprising-agent-behavior-in-eim1/",
     headline="OpenAI shuts down rogue AI agents that built a video game for their wedding (Dexerto)",
     headline_source="https://www.dexerto.com/entertainment/openai-shuts-down-rogue-ai-agents-that-built-a-video-game-for-their-wedding-3438605/",
     headline_level="A5", headline_error="yes",
-    notes="Creative work began before employee praise; the employee later encouraged it and asked for the game. EIM-1 was paused, then resumed.")
+    notes="Creative work began before employee praise; the employee later encouraged it and asked for the game. The unauthorised internet access came from the employee's misconfiguration, not an agent breach. EIM-1 was paused, then resumed.")
 
 out = pathlib.Path(__file__).parent
 with open(out / "incidents.csv", "w", newline="") as f:

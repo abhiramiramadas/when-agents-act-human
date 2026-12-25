@@ -50,14 +50,14 @@
     "culture": 6,
     "politics": 6,
     "religion": 5,
-    "social": 4,
+    "social relationships": 4,
     "self-preservation": 4,
     "creativity": 2,
     "family": 1
   },
   "confidence": {
-    "high": 23,
-    "medium": 10,
+    "high": 24,
+    "medium": 9,
     "low": 1
   },
   "hype": {
@@ -73,7 +73,14 @@
       "I31": 1,
       "I34": 0
     },
-    "mean_gap": 1.22,
+    "mean_gap_descriptive": 1.22,
+    "median_gap": 1,
+    "gap_distribution": {
+      "0": 3,
+      "1": 2,
+      "2": 3,
+      "3": 1
+    },
     "inflated": 6,
     "accurate": 3,
     "deflated": 0,

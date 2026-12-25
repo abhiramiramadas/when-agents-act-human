@@ -30,7 +30,9 @@ gaps = [L(r["headline_level"]) - L(r["autonomy"]) for r in h]
 out["hype"] = {
     "n": len(h),
     "gaps": {r["id"]: L(r["headline_level"]) - L(r["autonomy"]) for r in h},
-    "mean_gap": round(sum(gaps) / len(gaps), 2),
+    "mean_gap_descriptive": round(sum(gaps) / len(gaps), 2),
+    "median_gap": sorted(gaps)[len(gaps) // 2],
+    "gap_distribution": dict(sorted(collections.Counter(gaps).items())),
     "inflated": sum(g > 0 for g in gaps),
     "accurate": sum(g == 0 for g in gaps),
     "deflated": sum(g < 0 for g in gaps),

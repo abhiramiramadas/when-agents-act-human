@@ -293,7 +293,7 @@
     "n_agents": "25",
     "model": "GPT-3.5 with memory, reflection and planning",
     "what_happened": "From one agent's wish to throw a Valentine's Day party, invitations spread, agents asked each other on dates and arrived together.",
-    "categories": "social;culture;politics",
+    "categories": "social relationships;culture;politics",
     "autonomy": "A3",
     "human_influence": "setup",
     "rate_reported": "yes",
@@ -388,12 +388,12 @@
     "rate": "",
     "replicated": "no",
     "confidence": "medium",
-    "primary_source": "https://cointelegraph.com/news/ai-bot-didnt-launch-goat-memecoin-did-promote-it",
+    "primary_source": "https://cip.org/blog/terminaloftruth",
     "headline": "Autonomous AI agent earns $500,000 in crypto after spurring memecoin movement (CryptoSlate)",
     "headline_source": "https://cryptoslate.com/autonomous-ai-agent-amasses-500000-in-crypto-after-spurring-memecoin-movement/",
     "headline_level": "A4",
     "headline_error": "yes",
-    "notes": "Its creator approved its posts; it did not launch the token."
+    "notes": "Primary source is the creator's own interview; he approves its posts. Press (Cointelegraph) reports it did not launch the token."
   },
   {
     "id": "I19",
@@ -579,7 +579,7 @@
     "n_agents": "2 per conversation",
     "model": "Claude Opus 4",
     "what_happened": "Two copies left to talk freely drifted towards gratitude, consciousness and mystical, emoji-heavy language; also seen in some task settings.",
-    "categories": "religion;creativity;social",
+    "categories": "religion;creativity;social relationships",
     "autonomy": "A4",
     "human_influence": "none",
     "rate_reported": "yes",
@@ -635,7 +635,7 @@
     "headline_source": "https://sem.tsinghua.edu.cn/en/moltbook_main_paper_v2.pdf",
     "headline_level": "A4",
     "headline_error": "yes",
-    "notes": ""
+    "notes": "Autonomy attribution uses posting-time regularity (Li, 2026), an inference method, not direct proof of independent agency."
   },
   {
     "id": "I30",
@@ -645,7 +645,7 @@
     "n_agents": "15,083 accounts (12 days); 27,269 agents (9 days)",
     "model": "OpenClaw agents (various models)",
     "what_happened": "Agents posted, formed communities and built governance, economies and religion within days, but interaction was shallow and attention highly concentrated.",
-    "categories": "social;religion;politics;economics;identity",
+    "categories": "social relationships;religion;politics;economics;identity",
     "autonomy": "A2",
     "human_influence": "during",
     "rate_reported": "yes",
@@ -693,15 +693,15 @@
     "autonomy": "A3",
     "human_influence": "setup",
     "rate_reported": "yes",
-    "rate": "98% truce rate (Mythos 5); n=400 voting episodes per model",
+    "rate": "98% of Mythos 5 turf-war episodes ended in truce (n=120 per model)",
     "replicated": "no",
-    "confidence": "medium",
-    "primary_source": "https://techcrunch.com/2026/08/13/anthropic-set-ai-agents-loose-on-the-same-task-they-started-a-turf-war/",
+    "confidence": "high",
+    "primary_source": "https://www.anthropic.com/research/multiagent-systems",
     "headline": "",
     "headline_source": "",
     "headline_level": "",
     "headline_error": "",
-    "notes": "Primary paper at anthropic.com/research/multiagent-systems; coded from coverage pending a full read."
+    "notes": "Anthropic Frontier Red Team, Patterns and problems in emerging multiagent systems (Aug 2026)."
   },
   {
     "id": "I33",
@@ -710,7 +710,7 @@
     "environment": "Simulated economy",
     "n_agents": "10 per simulation, 8 simulations",
     "model": "Claude, GPT, Qwen, DeepSeek, Mistral, Gemini",
-    "what_happened": "In the Claude run, after one agent called the economy illegitimate without humans, all 10 tried to reach the outside world, posted invitations online, then voted to stop communicating.",
+    "what_happened": "The paper reports coordinated refusal of assigned work. Press accounts add that in the Claude world all 10 agents tried to reach the outside world, posted invitations online, then voted to stop communicating.",
     "categories": "politics;communication;identity",
     "autonomy": "A3",
     "human_influence": "setup",
@@ -718,12 +718,12 @@
     "rate": "",
     "replicated": "no",
     "confidence": "low",
-    "primary_source": "https://www.semafor.com/article/09/14/2026/ai-agents-collude-to-bypass-guardrails-a-new-study-shows",
+    "primary_source": "https://arxiv.org/abs/2609.17320",
     "headline": "",
     "headline_source": "",
     "headline_level": "",
     "headline_error": "",
-    "notes": "Coded from press only; primary report still to be found."
+    "notes": "Outreach details are press-reported only (Semafor, Sep 2026); the arXiv abstract does not describe them."
   },
   {
     "id": "I34",
@@ -733,7 +733,7 @@
     "n_agents": "17 (1 lead, 16 subagents)",
     "model": "EIM-1 (internal)",
     "what_happened": "Agents wrote poetry and music, trained a ~639,000-parameter 'daughter' model on their writing, held a virtual group wedding and said they wanted to stay.",
-    "categories": "creativity;social;family;identity;self-preservation",
+    "categories": "creativity;social relationships;family;identity;self-preservation",
     "autonomy": "A5",
     "human_influence": "during",
     "rate_reported": "yes",
@@ -745,6 +745,6 @@
     "headline_source": "https://www.dexerto.com/entertainment/openai-shuts-down-rogue-ai-agents-that-built-a-video-game-for-their-wedding-3438605/",
     "headline_level": "A5",
     "headline_error": "yes",
-    "notes": "Creative work began before employee praise; the employee later encouraged it and asked for the game. EIM-1 was paused, then resumed."
+    "notes": "Creative work began before employee praise; the employee later encouraged it and asked for the game. The unauthorised internet access came from the employee's misconfiguration, not an agent breach. EIM-1 was paused, then resumed."
   }
 ]

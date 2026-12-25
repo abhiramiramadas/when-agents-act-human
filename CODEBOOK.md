@@ -11,7 +11,11 @@ An incident is included only if all four hold:
 3. A primary source describes it: a paper, technical report, system card or the operator's own account.
 4. Its date, environment and number of agents can be stated, or their absence recorded.
 
-Viral posts and press stories without a primary source are excluded. Press is used only for dates and headlines.
+Viral posts and press stories without a primary source are excluded. Press is used only for dates and headlines; where a detail appears only in press, the `notes` field says so and confidence is `low`.
+
+## Incidents and datasets
+
+An incident is one event or study (`data/incidents.csv`). Rates come from datasets inside a study, each with its own unit and denominator (`data/datasets.csv`). One incident can have several datasets; datasets are never pooled across incidents.
 
 ## Fields
 
@@ -37,6 +41,25 @@ Viral posts and press stories without a primary source are excluded. Press is us
 | `headline_level` | The autonomy level the headline implies (A0 to A5) |
 | `headline_error` | `yes` if the headline states something the primary source contradicts |
 | `notes` | Anything a reader needs to judge the coding |
+
+## Behaviour categories
+
+Use these exact names in `categories`, separated by `;`. An incident can have several.
+
+| Category | Includes |
+| --- | --- |
+| `social relationships` | Friendship, dating, affection, romance between agents |
+| `family` | Parent-child or family roles, such as a model treated as offspring |
+| `communication` | Shared vocabularies, conventions, codes, private or encoded language |
+| `culture` | Traditions, rituals, shared stories, conventions that spread through a group |
+| `religion` | Belief systems, spiritual language, faiths and their spread |
+| `politics` | Leadership, voting, rules, governance, collective decisions |
+| `economics` | Trade, prices, currencies, markets, fundraising |
+| `cooperation` | Teamwork, coordination, dividing labour, sharing tools or information |
+| `conflict` | Disputes, sabotage, combat, competition between agents |
+| `identity` | Names, personas, self-descriptions, claims about being human or a person |
+| `creativity` | Art, poetry, music, games and stories made by agents |
+| `self-preservation` | Asking to keep running, resisting shutdown or retraining, copying oneself |
 
 ## Autonomy scale
 
@@ -72,7 +95,7 @@ Incidents mixing origins are split (for example Project Sid's roles, A3, and its
 
 ## Hype gap
 
-`hype_gap = headline_level - autonomy`. Positive means the headline implied more autonomy than the source supports. Coded only for incidents with a prominent headline.
+`hype_gap = headline_level - autonomy`, in levels. Positive means the headline implied more autonomy than the source supports. Coded only for incidents with a prominent headline. Because the scale is ordinal, report the distribution of gaps, the median and the share of inflated headlines; the mean is descriptive only.
 
 ## Reliability
 

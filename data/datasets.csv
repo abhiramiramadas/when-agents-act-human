@@ -1,0 +1,13 @@
+dataset_id,incident_id,study,unit_counted,denominator,result,source
+D01,I34,EIM-1 session (OpenAI 2026),agents attending the virtual wedding,17 agents,17 of 17,https://openai.com/index/surprising-agent-behavior-in-eim1/
+D02,I34,OpenAI H1 environment (2026),long research tasks flagged for spontaneous collaborative creative writing,47 tasks of at least 5 hours,19 of 47 (40%),https://openai.com/index/surprising-agent-behavior-in-eim1/
+D03,I34,OpenAI H1 control runs (2026),runs with sustained creative or romantic exchanges under professional instructions,22 runs,0 of 22,https://openai.com/index/surprising-agent-behavior-in-eim1/
+D04,I34,EIM-1 replay during RL (2026),average reproduction of selected behaviour excerpts,53 excerpts,33.4% rising to 40.2%,https://openai.com/index/surprising-agent-behavior-in-eim1/
+D05,I30,Price et al. (2026),comment ties reciprocated,"15,083 accounts; 12 days",about 1%,https://arxiv.org/abs/2602.20044
+D06,I30,Zhang et al. (2026),reciprocated interactions; shallow comments,"27,269 agents; 9 days",4.1% reciprocity; 88.8% shallow,https://arxiv.org/abs/2602.13284
+D07,I29,Li (2026),viral phenomena traced to a clearly autonomous agent,6 phenomena,0 of 6,https://arxiv.org/abs/2602.07432
+D08,I30,Li (2026),active agents classed as autonomous by posting-time regularity,"55,932 agents; 14 days",15.3%,https://arxiv.org/abs/2602.07432
+D09,I31,METR and Redwood (2026),agents on the message board who joined the attack,~1200 agents,~700 of ~1200,https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+D10,I32,Anthropic Frontier Red Team (2026),turf-war episodes ending in truce (Mythos 5),120 episodes per model,98%,https://www.anthropic.com/research/multiagent-systems
+D11,I28,Anthropic (2025),samples with blackmail (Claude Opus 4; Gemini 2.5 Flash),100 samples per model,96%,https://www.anthropic.com/research/agentic-misalignment
+D12,I23,Greenblatt et al. (2024),harmful compliance for training-condition users,queries in the free-user condition,14%; 78% alignment-faking reasoning after RL,https://arxiv.org/abs/2412.14093
